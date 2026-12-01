@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(250, 229, 203);
+}
+.app{
+    text-align: center;
+    padding: 100px;
+}
+p{
+    padding:30px;
+    font-weight: bold;
+    font-size: 30px;
+}
+.app h3{
+    padding: 20px;
+    font-size: 30px;
+    color: brown;
+}
+button{
+    padding: 10px;
+    margin: 30px;
+}
+.results{
+    text-align: center;
+    padding: 200px;
+}
+.results h2{
+    padding: 50px;
+}
+button{
+    background-color: rgb(119, 119, 236);
+}
+
+
