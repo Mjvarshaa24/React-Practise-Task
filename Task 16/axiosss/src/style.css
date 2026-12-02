@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.details{
+    text-align: center;
+    padding: 20px;
+}
+input{
+    width: 300px;
+    padding: 10px;
+    margin: 20px 0px;
+}
+.posts{
+    display: grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+.card{
+    background-color: lightblue;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: left;
+}
+.card h3{
+    color: darkblue;
+    font-style: italic;
+}
+
+
